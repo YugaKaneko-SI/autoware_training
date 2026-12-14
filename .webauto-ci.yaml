@@ -80,7 +80,7 @@ artifacts:
       base_container_image:
         from: ubuntu:22.04
       output_container_image:
-        from: assert-deploy
+        from: asset-deploy
         workdir: /opt/autoware
         user: autoware
 
