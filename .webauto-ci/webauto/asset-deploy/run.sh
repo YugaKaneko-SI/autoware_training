@@ -1,8 +1,8 @@
 #!/bin/bash -e
 
-:"${WEBAUTO_CI_ML_PACKAGES_PATH:=}"
+: "${WEBAUTO_CI_ML_PACKAGES_PATH:=}"
 
-:"${ML_MODELS_PATH:=}"
+: "${ML_MODELS_PATH:=}"
 
 if [ -n "$WEBAUTO_CI_ML_PACKAGES_PATH" ] && [ -n "$ML_MODELS_PATH" ]; then
   sudo mkdir -p "$(dirname "$ML_MODELS_PATH")"
